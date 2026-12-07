@@ -6,5 +6,5 @@ INSTRUCTIONS: Download my thing I made. You will then add websites, HTML files, 
 You have the ability to rearrange websites, files, and folders but dragging and dropping them. You can add a thumbnail to these (optional) which will make it nicer looking by inserting the link to a picture. You can upload HTML files by downloading an HTML file from somewhere (maybe from the def not games) and upload it to there. Once you add and open it, it will open in the same page unlike the websites which go to their own tab. You can fullscreen or quit while in it.
 
 KNOWN ISSUES: 1\. When you fullscreen on some HTML files it won’t account for it and will just keep the same aspect ratio, the fix is literally to just click the fullscreen before the file loads and you won’t have this problem.  
-2\. This is really a you problem but the reason it seems the UI is too big for the screen is because these Chromebook screens are absolutely tiny AND you have at like 150% size.  
-3\. For some reason webretro (RetroArch) duplicates, it works but you fully fullscreen, I tried to fix it but I wasn’t able to.
+2\. This is really a you problem but the reason it seems the UI is too big for the screen is because these Chromebook screens are absolutely tiny AND you have it at like 150% size.  
+3\. For some reason webretro (RetroArch) duplicates, it works but you can't fully fullscreen, I tried to fix it but I wasn’t able to.
